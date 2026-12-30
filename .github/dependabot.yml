@@ -1,0 +1,87 @@
+# Groups related packages so that they are upgraded in a single pull request.
+# Packages that declare peer dependencies on each other (e.g. vitest and
+# @vitest/*) break `npm ci` when only one of them is bumped.
+#
+# A group applies either to version updates or to security updates, hence each
+# group is declared once for each.
+version: 2
+updates:
+- package-ecosystem: npm
+  directory: "/"
+  schedule:
+    interval: weekly
+  groups:
+    testing:
+      applies-to: version-updates
+      patterns:
+      - vitest
+      - "@vitest/*"
+      - "@vue/test-utils"
+      - happy-dom
+      - jsdom
+      - canvas
+    testing-security:
+      applies-to: security-updates
+      patterns:
+      - vitest
+      - "@vitest/*"
+      - "@vue/test-utils"
+      - happy-dom
+      - jsdom
+      - canvas
+    build:
+      applies-to: version-updates
+      patterns:
+      - vite
+      - "@vitejs/*"
+      - tailwindcss
+      - "@tailwindcss/*"
+      - postcss
+      - autoprefixer
+    build-security:
+      applies-to: security-updates
+      patterns:
+      - vite
+      - "@vitejs/*"
+      - tailwindcss
+      - "@tailwindcss/*"
+      - postcss
+      - autoprefixer
+    lint:
+      applies-to: version-updates
+      patterns:
+      - eslint
+      - eslint-*
+      - "@eslint/*"
+      - globals
+      - prettier
+    lint-security:
+      applies-to: security-updates
+      patterns:
+      - eslint
+      - eslint-*
+      - "@eslint/*"
+      - globals
+      - prettier
+    app:
+      applies-to: version-updates
+      patterns:
+      - vue
+      - "@vue/*"
+      - konva
+      - vue-konva
+    app-security:
+      applies-to: security-updates
+      patterns:
+      - vue
+      - "@vue/*"
+      - konva
+      - vue-konva
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+  groups:
+    actions:
+      patterns:
+      - "*"
