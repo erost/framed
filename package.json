@@ -27,7 +27,7 @@
     "eslint": "^10.0.2",
     "eslint-plugin-vue": "^10.8.0",
     "globals": "^17.4.0",
-    "happy-dom": "^20.0.0",
+    "happy-dom": "^21.0.4",
     "jsdom": "^29.0.0",
     "postcss": "^8.5.25",
     "prettier": "^3.6.2",
