@@ -18,14 +18,14 @@ Picture Frame Creator is a Vue.js-based web application that allows users to cre
 ### Core Dependencies
 | Technology | Version | Purpose |
 |-----------|---------|---------|
-| Vue.js 3 | 3.5.22 | Frontend framework with Composition API |
-| Konva.js | 9.3.22 | Canvas manipulation library |
-| vue-konva | 3.2.6 | Vue wrapper for Konva.js |
-| Tailwind CSS | 3.4.18 | Utility-first CSS framework |
-| Vite | 5.0.11 | Build tool and dev server |
-| Vitest | 1.2.1 | Testing framework |
-| ESLint | 8.56.0 | Code linting |
-| Prettier | 3.2.4 | Code formatting |
+| Vue.js 3 | 3.5.44 | Frontend framework with Composition API |
+| Konva.js | 10.2.3 | Canvas manipulation library |
+| vue-konva | 3.4.0 | Vue wrapper for Konva.js |
+| Tailwind CSS | 4.2.2 | Utility-first CSS framework |
+| Vite | 8.4.6 | Build tool and dev server |
+| Vitest | 5.1.2 | Testing framework |
+| ESLint | 10.17.0 | Code linting |
+| Prettier | 3.8.1 | Code formatting |
 
 ---
 
